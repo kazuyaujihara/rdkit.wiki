@@ -18,7 +18,7 @@ make -j 16 install
 cd $BUILD_DIR
 export RDBASE=$BUILD_DIR
 export PYTHONPATH=$BUILD_DIR:$PYTHONPATH
-export LD_LIBRARY_PATH=$RDBASE/lib:/lib:/usr/local/lib:/usr/local/nvidia/lib:/usr/local/nvidia/lib64
+export LD_LIBRARY_PATH=$RDBASE/lib:/lib:$LD_LIBRARY_PATH
 export QT_QPA_PLATFORM='offscreen'
 ctest -j 16 --output-on-failure -T Test
 
